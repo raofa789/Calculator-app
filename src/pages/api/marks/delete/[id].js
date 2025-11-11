@@ -3,7 +3,7 @@ import { MongoClient, ObjectId } from "mongodb";
 export default async function handler(req , res){
    if(req.method == 'DELETE'){
      // الاتصال بقاعدة البيانات
-          const client = await MongoClient.connect("mongodb://localhost:27017");
+          const client = await MongoClient.connect("mongodb+srv://raofayounis:RR750RR175@cluster0.nidu3nl.mongodb.net/");
           const db = client.db("MarksDB");  
           const marksCollection = db.collection("marks");
     
